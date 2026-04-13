@@ -1,0 +1,346 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at top left, #ff8dc7 0%, transparent 25%),
+        radial-gradient(circle at top right, #7a7dff 0%, transparent 25%),
+        radial-gradient(circle at bottom left, #7df9ff 0%, transparent 25%),
+        linear-gradient(135deg, #ffedf7, #eef4ff, #fff4d9);
+    color: #222;
+}
+
+/* HEADER */
+.header {
+    width: 100%;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 10px 35px rgba(93, 76, 255, 0.15);
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #ff2f92, #7a5cff, #00b7ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #2d2d2d;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 18px;
+    transition: 0.35s;
+    background: rgba(255, 255, 255, 0.35);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+.menu a:hover {
+    background: linear-gradient(135deg, #ff5cab, #7b61ff, #19c2ff);
+    color: white;
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 14px 28px rgba(123, 97, 255, 0.28);
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+    gap: 32px;
+    padding: 50px 60px;
+}
+
+.hero-left,
+.hero-right {
+    width: 50%;
+    min-height: 520px;
+    border-radius: 34px;
+}
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 55px;
+    box-shadow: 0 20px 45px rgba(88, 79, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.hero-right {
+    overflow: hidden;
+    padding: 14px;
+    box-shadow: 0 20px 45px rgba(255, 83, 171, 0.18);
+}
+
+.hero-right img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 24px;
+}
+
+/* HERO 1 */
+.hero1 .hero-left {
+    background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08)),
+        linear-gradient(135deg, #ffb6d9, #d7c4ff, #b9eeff);
+}
+
+.hero1 .hero-right {
+    background: linear-gradient(135deg, #ff5ea8, #8a6bff, #2ecfff);
+}
+
+.hero1 h1 {
+    font-size: 68px;
+    line-height: 1.05;
+    margin-bottom: 22px;
+    background: linear-gradient(90deg, #ff1f86, #6a4dff, #00aef0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero1 p {
+    font-size: 24px;
+    line-height: 1.8;
+    color: #4a3d55;
+    font-weight: 600;
+}
+
+/* HERO 2 */
+.hero2 .hero-left {
+    background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08)),
+        linear-gradient(135deg, #ffe39d, #ffc3e5, #c7d6ff);
+}
+
+.hero2 .hero-right {
+    background: linear-gradient(135deg, #ffb347, #ff69b4, #7f7fff);
+}
+
+.hero2 h2 {
+    font-size: 58px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ff8a00, #ff2f92, #5f5fff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero2 p {
+    font-size: 23px;
+    line-height: 1.8;
+    color: #51435d;
+    font-weight: 600;
+}
+
+/* HERO 3 */
+.hero3 .hero-left {
+    background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08)),
+        linear-gradient(135deg, #a7fff1, #b8d8ff, #ffd2e8);
+}
+
+.hero3 .hero-right {
+    background: linear-gradient(135deg, #14d9c8, #5a9cff, #ff79b0);
+}
+
+.hero3 h2 {
+    font-size: 56px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #00bfa5, #377dff, #ff3e9d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero3 p {
+    font-size: 23px;
+    line-height: 1.8;
+    color: #4a4a63;
+    font-weight: 600;
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    padding: 70px 60px;
+    background: linear-gradient(135deg, #ff5ea8, #8a6bff, #2ecfff);
+    margin-top: 40px;
+}
+
+.footer-quti {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 40px;
+    border-radius: 30px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.footer-quti h2 {
+    font-size: 42px;
+    color: white;
+    margin-bottom: 16px;
+}
+
+.footer-text {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+.footer-malumot p {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 14px;
+    line-height: 1.7;
+}
+
+.footer-malumot a {
+    color: #fff8b3;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.footer-malumot a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 18px 25px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu a {
+        font-size: 15px;
+        padding: 10px 14px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 30px 25px;
+    }
+
+    .hero-left,
+    .hero-right {
+        width: 100%;
+    }
+
+    .hero-left {
+        padding: 30px;
+    }
+
+    .hero1 h1 {
+        font-size: 40px;
+    }
+
+    .hero2 h2,
+    .hero3 h2 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 15px 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .hero {
+        padding: 20px 15px;
+        gap: 20px;
+    }
+
+    .hero-left {
+        padding: 20px;
+    }
+
+    .hero1 h1 {
+        font-size: 28px;
+    }
+
+    .hero2 h2,
+    .hero3 h2 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .footer {
+        padding: 40px 15px;
+    }
+
+    .footer-quti {
+        padding: 25px;
+    }
+
+    .footer-quti h2 {
+        font-size: 26px;
+    }
+
+    .footer-text,
+    .footer-malumot p {
+        font-size: 16px;
+    }
+}
